@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LKPD Ide Pokok Kelas V - Mutiara Zahra Khairunnisa</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#FFF8E1;color:#222}
+header{background:linear-gradient(135deg,#FFD54F,#4DB6AC);padding:28px 18px;text-align:center}
+header h1{margin:0;font-size:30px}header p{margin:6px 0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;background:#fff;padding:10px;position:sticky;top:0;box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:10}
+nav button{border:0;padding:10px 16px;border-radius:20px;background:#E0F2F1;font-weight:700;cursor:pointer}
+nav button.active,nav button:hover{background:#00796B;color:#fff}
+main{max-width:900px;margin:auto;padding:18px}
+.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.paragraf{background:#FFFDE7;border-left:6px solid #FFB300;padding:14px;border-radius:10px;line-height:1.7}
+.kalimat-utama{background:#C8E6C9;padding:2px 6px;border-radius:6px;font-weight:700}
+.ide{background:#E1F5FE;border:2px dashed #0288D1;padding:12px;border-radius:10px;margin-top:10px}
+button.btn{background:#00796B;color:#fff;border:0;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer}
+button.btn2{background:#FF8F00;color:#fff;border:0;padding:9px 14px;border-radius:10px;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border:2px solid #ddd;border-radius:12px;background:#fff;cursor:pointer}
+.opt:hover{border-color:#00796B}
+.feedback{padding:12px;border-radius:10px;margin-top:10px;display:none}
+.correct{background:#C8E6C9}.wrong{background:#FFCDD2}
+.progress{height:12px;background:#eee;border-radius:20px;overflow:hidden}.progress div{height:100%;background:#00796B;width:0%}
+footer{text-align:center;padding:20px;color:#555}
+input[type=text]{width:100%;padding:12px;border-radius:10px;border:2px solid #ddd}
+.hidden{display:none}
+.badge{display:inline-block;background:#fff;padding:5px 12px;border-radius:20px;font-weight:700}
+</style></head><body>
+<header><div class="badge">BAHASA INDONESIA • KELAS V SD</div>
+<h1>🌻 LKPD Interaktif<br>Menentukan Ide Pokok</h1>
+<p><b>Berbasis Contoh Bertahap</b> • Worked Example - Guided Practice - Independent Practice</p>
+<p>Peneliti: <b>Mutiara Zahra Khairunnisa</b><br>Universitas Setia Budhi Rangkasbitung</p>
+</header>
+<nav id="nav">
+<button class="active" onclick="show('beranda',this)">🏠 Beranda</button>
+<button onclick="show('materi',this)">📖 Materi</button>
+<button onclick="show('tahap1',this)">👀 Tahap 1</button>
+<button onclick="show('tahap2',this)">✏️ Tahap 2</button>
+<button onclick="show('tahap3',this)">🏆 Tahap 3</button>
+<button onclick="show('bank',this)">📚 Bank Paragraf</button>
+</nav>
+<main>
+<section id="beranda">
+<div class="card"><h2>Selamat Datang, Anak Hebat! 👋</h2><p>Hari ini kita belajar <b>menentukan ide pokok</b> dari sebuah paragraf. Kita belajar pelan-pelan, dari contoh sampai bisa sendiri!</p>
+<p><b>Tujuan Pembelajaran:</b> Siswa dapat menentukan ide pokok paragraf dengan tepat.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;text-align:center">
+<div style="background:#FFF3E0;padding:12px;border-radius:12px"><b>TAHAP 1</b><br>👀 Amati Contoh<br><small>Lihat contoh lengkap</small></div>
+<div style="background:#E0F2F1;padding:12px;border-radius:12px"><b>TAHAP 2</b><br>✏️ Coba Bersama<br><small>Ada petunjuk / hint</small></div>
+<div style="background:#E3F2FD;padding:12px;border-radius:12px"><b>TAHAP 3</b><br>🏆 Coba Sendiri<br><small>Tanpa hint, dapat nilai!</small></div>
+</div><br><button class="btn" onclick="show('materi',document.querySelectorAll('nav button')[1])">Mulai Belajar ➜</button></div>
+<div class="card"><h3>Cara Menggunakan LKPD Ini</h3><ol><li>Baca <b>Materi</b> dulu.</li><li>Kerjakan <b>Tahap 1</b> sampai paham.</li><li>Lanjut ke <b>Tahap 2</b> dengan bantuan hint.</li><li>Terakhir, uji dirimu di <b>Tahap 3</b>.</li></ol></div>
+</section>
+
+<section id="materi" class="hidden">
+<div class="card"><h2>📖 Apa Itu Ide Pokok?</h2><p><b>Ide pokok</b> adalah gagasan utama / inti yang dibahas dalam sebuah paragraf. Ide pokok biasanya ada di <b>kalimat utama</b>.</p><p><b>Kalimat penjelas</b> adalah kalimat yang menjelaskan / mendukung ide pokok.</p></div>
+<div class="card"><h3>⭐ Ciri-Ciri Ide Pokok</h3><ul><li>Bisa terletak di awal, tengah, atau akhir paragraf</li><li>Bersifat umum, bukan contoh kecil</li><li>Kalimat lain menjelaskan ide pokok itu</li></ul></div>
+<div class="card"><h3>🔍 3 Langkah Menemukan Ide Pokok</h3><p><b>1. Baca</b> seluruh paragraf dengan teliti.<br><b>2. Temukan</b> kalimat utama (kalimat paling penting).<br><b>3. Simpulkan</b> apa yang dibahas paragraf itu dalam 1 kalimat.</p></div>
+<div class="card"><h3>Contoh Cepat</h3><div class="paragraf"><span class="kalimat-utama">Gotong royong membuat pekerjaan berat menjadi ringan.</span> Warga bekerja sama membersihkan selokan, mengecat pos ronda, dan memperbaiki jalan. Semua pekerjaan selesai lebih cepat karena dilakukan bersama-sama.</div><div class="ide"><b>Ide Pokok:</b> Gotong royong membuat pekerjaan berat menjadi ringan.</div></div>
+<button class="btn" onclick="show('tahap1',document.querySelectorAll('nav button')[2])">Lanjut ke Tahap 1 ➜</button>
+</section>
+
+<section id="tahap1" class="hidden">
+<div class="card"><h2>👀 Tahap 1 - Amati Contoh (Contoh Tuntas)</h2><p>Kamu hanya perlu <b>membaca dan mengamati</b>. Ide pokoknya sudah diberi tahu. Perhatikan cara menemukannya!</p></div>
+<div class="card"><h3>Contoh 1 - Lingkungan</h3><div class="paragraf"><span class="kalimat-utama">Menjaga kebersihan lingkungan adalah tanggung jawab semua warga.</span> Setiap pagi warga menyapu halaman, membuang sampah pada tempatnya, dan membersihkan selokan. Lingkungan yang bersih membuat warga sehat dan nyaman.</div><div class="ide"><b>Ide Pokok:</b> Menjaga kebersihan lingkungan adalah tanggung jawab semua warga.<br><b>Kenapa?</b> Karena kalimat pertama adalah kalimat utama, kalimat lain hanya menjelaskan cara menjaganya.</div></div>
+<div class="card"><h3>Contoh 2 - Kesehatan</h3><div class="paragraf"><span class="kalimat-utama">Olahraga teratur membuat tubuh sehat dan kuat.</span> Siti berlari setiap pagi, Edo bersepeda setiap sore, dan mereka jarang sakit. Tubuh yang bugar membuat belajar pun semangat.</div><div class="ide"><b>Ide Pokok:</b> Olahraga teratur membuat tubuh sehat dan kuat.</div></div>
+<div class="card"><h3>Contoh 3 - Hewan</h3><div class="paragraf">Kupu-kupu memiliki warna sayap yang indah. <span class="kalimat-utama">Warna sayap kupu-kupu yang indah itu berfungsi untuk melindungi diri dari pemangsa.</span> Pemangsa akan terkecoh dan mengira kupu-kupu adalah bunga.</div><div class="ide"><b>Ide Pokok:</b> Warna sayap kupu-kupu yang indah berfungsi untuk melindungi diri.<br><b>Catatan:</b> Ide pokok tidak selalu di awal! Bisa di tengah.</div></div>
+<button class="btn" onclick="show('tahap2',document.querySelectorAll('nav button')[3])">Saya Sudah Paham, Lanjut Tahap 2 ➜</button>
+</section>
+
+<section id="tahap2" class="hidden">
+<div class="card"><h2>✏️ Tahap 2 - Coba Bersama (Latihan Terbimbing)</h2><p>Pilih ide pokok yang tepat. Kalau bingung, klik <b>Lihat Hint</b>. Ada petunjuk bertahap!</p><div class="progress"><div id="p2"></div></div><p id="score2">Skor Tahap 2: 0 / 4</p></div>
+<div id="q2"></div>
+<button class="btn" onclick="show('tahap3',document.querySelectorAll('nav button')[4])">Lanjut ke Tahap 3 ➜</button>
+</section>
+
+<section id="tahap3" class="hidden">
+<div class="card"><h2>🏆 Tahap 3 - Coba Sendiri (Mandiri)</h2><p>Tanpa hint! Buktikan kamu sudah bisa.</p><div class="progress"><div id="p3"></div></div><p id="score3">Skor Tahap 3: 0 / 5 • Nilai: 0</p></div>
+<div id="q3"></div>
+<div class="card"><h3>✍️ Soal Isian - Tulis Ide Pokokmu</h3><div class="paragraf">Membaca buku setiap hari membuat wawasan kita luas. Dari buku kita tahu tentang negara lain, ilmu pengetahuan, dan kisah-kisah inspiratif. Anak yang gemar membaca akan lebih percaya diri saat berbicara.</div><p>Tulis ide pokok menurutmu:</p><input type="text" id="isian" placeholder="Contoh: Membaca buku membuat wawasan luas..."><br><br><button class="btn2" onclick="cekIsian()">Cek Jawabanku</button><div id="fbIsian" class="feedback"></div><p><b>Kunci:</b> Membaca buku setiap hari membuat wawasan kita luas.</p></div>
+<div class="card" id="hasilAkhir" style="display:none"><h2>🎉 Hasil Belajarmu</h2><p id="hasilText"></p><button class="btn" onclick="location.reload()">🔄 Ulangi dari Awal</button></div>
+</section>
+
+<section id="bank" class="hidden">
+<div class="card"><h2>📚 Bank Paragraf - Latihan Tambahan</h2><p>Klik paragraf untuk melihat ide pokoknya.</p></div>
+<div id="bankList"></div>
+</section>
+</main>
+<footer><b>LKPD Berbasis Contoh Bertahap - Menentukan Ide Pokok Kelas V</b><br>Mutiara Zahra Khairunnisa • Universitas Setia Budhi Rangkasbitung<br><small>Rubrik Guru: Tahap 1 = memahami contoh • Tahap 2 = terbimbing (skor 25/soal) • Tahap 3 = mandiri (skor 20/soal) • Isian dinilai dari ketepatan gagasan utama</small></footer>
+<script>
+function show(id,btn){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0)}
+const q2data=[
+{par:"<span class='kalimat-utama'>Bermain sepeda harus memperhatikan keselamatan.</span> Gunakan helm, periksa rem, dan jangan bermain di jalan raya yang ramai. Keselamatan adalah yang paling utama.",opts:["Bermain sepeda harus memperhatikan keselamatan.","Menggunakan helm saat bersepeda.","Jangan bermain di jalan raya."],ans:0,hint1:"Cari kalimat yang paling umum, bukan contoh kecil.",hint2:"Kalimat pertama adalah kalimat utama."},
+{par:"Semut dikenal sebagai hewan yang rajin. <span class='kalimat-utama'>Semut bekerja sama mengumpulkan makanan untuk musim kemarau.</span> Mereka berjalan beriringan dan saling membantu.",opts:["Semut berjalan beriringan.","Semut bekerja sama mengumpulkan makanan untuk musim kemarau.","Semut adalah hewan yang rajin."],ans:1,hint1:"Ide pokok bukan di awal kali ini, coba baca kalimat kedua.",hint2:"Kalimat kedua dijelaskan oleh kalimat pertama dan ketiga."},
+{par:"<span class='kalimat-utama'>Sampah plastik berbahaya bagi lingkungan.</span> Plastik sulit terurai dan mencemari tanah dan laut. Hewan laut bisa mati karena memakan plastik.",opts:["Hewan laut bisa mati karena plastik.","Sampah plastik berbahaya bagi lingkungan.","Plastik sulit terurai."],ans:1,hint1:"Kalimat mana yang mencakup semua isi paragraf?",hint2:"Lihat kalimat pertama."},
+{par:"<span class='kalimat-utama'>Menabung melatih kita hidup hemat dan disiplin.</span> Uang jajan yang disisihkan bisa dipakai untuk membeli buku atau keperluan mendesak. Anak yang rajin menabung tidak panik saat butuh uang.",opts:["Anak yang rajin menabung tidak panik.","Uang jajan bisa untuk membeli buku.","Menabung melatih kita hidup hemat dan disiplin."],ans:2,hint1:"Apa manfaat menabung secara umum?",hint2:"Kalimat pertama menjelaskan manfaatnya."}
+];
+const q3data=[
+{par:"<span class='kalimat-utama'>Gotong royong membuat pekerjaan berat menjadi ringan.</span> Warga bekerja sama membersihkan selokan dan memperbaiki jalan. Semua selesai lebih cepat.",opts:["Warga membersihkan selokan.","Gotong royong membuat pekerjaan berat menjadi ringan.","Warga memperbaiki jalan."],ans:1},
+{par:"<span class='kalimat-utama'>Sarapan penting agar tubuh bertenaga untuk belajar.</span> Anak yang sarapan lebih fokus dan tidak mudah lelah. Sarapan bisa berupa roti, telur, dan susu.",opts:["Sarapan bisa berupa roti dan telur.","Sarapan penting agar tubuh bertenaga untuk belajar.","Anak yang sarapan lebih fokus."],ans:1},
+{par:"Pantai Pangandaran sangat ramai saat liburan. <span class='kalimat-utama'>Keindahan Pantai Pangandaran menarik banyak wisatawan.</span> Wisatawan bermain pasir, berenang, dan menikmati matahari terbenam.",opts:["Wisatawan bermain pasir.","Keindahan Pantai Pangandaran menarik banyak wisatawan.","Pantai Pangandaran ramai saat liburan."],ans:1},
+{par:"<span class='kalimat-utama'>Membuang sampah sembarangan menyebabkan banjir.</span> Sampah menumpuk dan menyumbat selokan. Saat hujan, air meluap ke jalan.",opts:["Sampah menumpuk di selokan.","Saat hujan air meluap.","Membuang sampah sembarangan menyebabkan banjir."],ans:2},
+{par:"<span class='kalimat-utama'>Batik adalah warisan budaya Indonesia yang harus dilestarikan.</span> Motif batik berbeda di setiap daerah. Anak-anak diajak belajar membatik di sekolah.",opts:["Motif batik berbeda di setiap daerah.","Batik adalah warisan budaya Indonesia yang harus dilestarikan.","Anak-anak belajar membatik."],ans:1}
+];
+let s2=0,s3=0,done2=new Set(),done3=new Set();
+function renderQuiz(el,data,scoreFn,done,progId,scoreId,tipe){
+ let h='';data.forEach((q,i)=>{
+  h+='<div class="card"><div class="paragraf">'+q.par+'</div><p><b>Ide pokok paragraf di atas adalah...</b></p>';
+  q.opts.forEach((o,j)=>{h+='<button class="opt" onclick="jawab(this,'+i+','+j+','+q.ans+',\''+tipe+'\')">'+o+'</button>'});
+  if(q.hint1) h+='<button class="btn2" onclick="this.nextElementSibling.style.display=\'block\'">💡 Lihat Hint</button><div class="feedback" style="background:#FFF3E0">Hint 1: '+q.hint1+'<br>Hint 2: '+q.hint2+'</div>';
+  h+='<div class="feedback"></div></div>';
+ });document.getElementById(el).innerHTML=h;
+}
+function jawab(btn,i,j,ans,tipe){
+ let card=btn.closest('.card');let fb=card.querySelectorAll('.feedback');let last=fb[fb.length-1];
+ if(tipe==='2'){if(done2.has(i))return;done2.add(i);if(j===ans){s2++;last.textContent='✅ Benar! Hebat!';last.className='feedback correct';}else{last.textContent='❌ Belum tepat. Coba ingat lagi kalimat utamanya ya.';last.className='feedback wrong';}last.style.display='block';document.getElementById('p2').style.width=(done2.size/4*100)+'%';document.getElementById('score2').textContent='Skor Tahap 2: '+s2+' / 4';}
+ else{if(done3.has(i))return;done3.add(i);if(j===ans){s3++;last.textContent='✅ Benar!';last.className='feedback correct';}else{last.textContent='❌ Belum tepat.';last.className='feedback wrong';}last.style.display='block';document.getElementById('p3').style.width=(done3.size/5*100)+'%';document.getElementById('score3').textContent='Skor Tahap 3: '+s3+' / 5 • Nilai: '+(s3*20);if(done3.size===5){document.getElementById('hasilAkhir').style.display='block';document.getElementById('hasilText').textContent='Nilai Tahap 3 kamu: '+(s3*20)+' dari 100. '+(s3>=4?'Kamu sudah hebat! 🎉':'Terus semangat, ulangi Tahap 1 dan 2 ya! 💪');}}
+}
+function cekIsian(){let v=document.getElementById('isian').value.toLowerCase();let fb=document.getElementById('fbIsian');fb.style.display='block';if(v.includes('membaca')&&v.includes('wawasan')){fb.textContent='✅ Bagus! Ide pokokmu sudah tepat.';fb.className='feedback correct';}else if(v.length<5){fb.textContent='Tulis dulu ide pokokmu ya.';fb.className='feedback wrong';}else{fb.textContent='Hampir! Bandingkan dengan kunci di bawah ya. Intinya: membaca membuat wawasan luas.';fb.className='feedback correct';}}
+const bank=[
+["🌿 Lingkungan","Menjaga kebersihan sungai penting bagi kehidupan warga. Sungai yang bersih menjadi sumber air dan tempat ikan hidup. Warga tidak boleh membuang sampah ke sungai.","Menjaga kebersihan sungai penting bagi kehidupan warga."],
+["🤝 Gotong Royong","Warga Desa Sukamaju bergotong royong membangun jembatan. Bapak-bapak mengangkat kayu, ibu-ibu menyiapkan makanan, anak-anak membantu membawa air. Jembatan selesai dalam dua hari.","Warga Desa Sukamaju bergotong royong membangun jembatan."],
+["💪 Kesehatan","Tidur cukup membuat anak tumbuh sehat dan semangat belajar. Anak kelas V sebaiknya tidur 9 jam setiap malam. Tubuh yang cukup istirahat tidak mudah sakit.","Tidur cukup membuat anak tumbuh sehat dan semangat belajar."],
+["💻 Teknologi","Internet membantu siswa belajar dari rumah. Siswa bisa menonton video pembelajaran, membaca e-book, dan bertanya kepada guru lewat pesan. Internet harus digunakan dengan bijak.","Internet membantu siswa belajar dari rumah."],
+["🎭 Budaya","Tari Jaipong berasal dari Jawa Barat. Gerakannya lincah dan diiringi musik kendang. Banyak anak belajar tari Jaipong untuk melestarikan budaya.","Tari Jaipong berasal dari Jawa Barat."],
+["🐘 Hewan","Gajah adalah hewan darat terbesar di dunia. Gajah memiliki belalai panjang untuk mengambil makanan dan minum. Gajah hidup berkelompok dan saling melindungi.","Gajah adalah hewan darat terbesar di dunia."]
+];
+let bh='';bank.forEach((b,i)=>{bh+='<div class="card"><h3>'+b[0]+'</h3><div class="paragraf">'+b[1]+'</div><button class="btn2" onclick="this.nextElementSibling.style.display=\'block\'">Lihat Ide Pokok</button><div class="ide" style="display:none"><b>Ide Pokok:</b> '+b[2]+'</div></div>'});document.getElementById('bankList').innerHTML=bh;
+renderQuiz('q2',q2data);renderQuiz('q3',q3data);
+</script></body></html>
